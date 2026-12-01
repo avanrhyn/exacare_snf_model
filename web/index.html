@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNF Account Graph</title>
+<meta name="description" content="Prototype: skilled nursing facility to operator account graph, enrichment pipeline and GTM signals.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2300463c%27/%3E%3Cpath d=%27M6 16h20%27 stroke=%27%23e6f5c8%27 stroke-width=%274%27 stroke-linecap=%27round%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%275%27 fill=%27%2300463c%27 stroke=%27%23e6f5c8%27 stroke-width=%273%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="hero band">
+  <div class="wrap top">
+    <div>
+      <h1>SNF account graph</h1>
+      <p class="lede" id="lede">Loading pipeline output…</p>
+      <p class="srcline" id="srcline"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Views">
+  <div class="wrap scroll">
+    <a href="#accounts">Accounts</a>
+    <a href="#signals">Signals</a>
+    <a href="#how">How it works</a>
+  </div>
+</nav>
+
+<main>
+  <section class="view band" id="v-accounts">
+    <div class="wrap">
+      <div class="vhead">
+        <h2>Accounts, ranked by who to call this week</h2>
+        <p>Priority = fit (who to sell to) + intent (when to call). Click an account to see its buildings, the CMS cross-check and why it ranks where it does. The sample has no tier field, so “today” is rebuilt from the brief’s description of the current rule: facility count, plus a website or LinkedIn for the top tier.</p>
+        <div class="controls">
+          <label for="acct-q">Search</label><input id="acct-q" type="search" placeholder="Operator, brand or state">
+          <label for="acct-tier">Tier</label>
+          <select id="acct-tier"><option value="">All</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+          <span class="mv" id="acct-count" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="scroll"><table class="accts" id="acct-table"></table></div>
+    </div>
+  </section>
+
+  <section class="view band" id="v-signals" hidden>
+    <div class="wrap">
+      <div class="vhead">
+        <h2>Signals, routed to the people who act on them</h2>
+        <p>Each signal carries the evidence, why it matters now, the play and who owns it. Open a card’s Slack message or HubSpot task to see exactly what the pipeline writes.</p>
+        <div class="controls chips" id="sig-filter" role="group" aria-label="Filter by signal type"></div>
+      </div>
+      <div class="cards" id="sig-cards"></div>
+    </div>
+  </section>
+
+  <section class="view band" id="v-how" hidden>
+    <div class="wrap">
+      <div class="vhead">
+        <h2>How it works</h2>
+        <p>The facility is the unit of record, the operator is the account, and the dated link between them is the most valuable data we own. Six stages keep that link correct and act the moment it changes.</p>
+      </div>
+      <div class="ex shows" aria-label="What this prototype shows and what it assumes">
+        <div class="panel"><b>Real</b><p>The sample extract and public CMS Provider Information (October 2026 file), joined on CCN. Every count on this page comes from that run.</p></div>
+        <div class="panel"><b>Rebuilt</b><p>Today’s tier, from the brief’s description. The sample has no tier field and no job-title data.</p></div>
+        <div class="panel"><b>Assumed</b><p>Score weights and thresholds, and $60 per bed for ACV potential: a starting point to calibrate against won and lost deals.</p></div>
+        <div class="panel"><b>Stubbed</b><p>Clay lookups are a queue; HubSpot and Slack writes are the payloads the pipeline would send.</p></div>
+      </div>
+      <div class="model">
+        <pre class="mermaid" id="er">
+erDiagram
+  OPERATOR ||--o{ FACILITY_OPERATOR : "operates (dated)"
+  FACILITY ||--o{ FACILITY_OPERATOR : "is operated by"
+  OPERATOR ||--o{ PERSON : "owners, contacts"
+  FACILITY ||--o{ PERSON : "building staff"
+  OPERATOR ||--o{ SIGNAL : "raises"
+  OPERATOR {
+    string operator_uid PK
+    string cms_chain_id "ID in CMS"
+    string paid_source_id "ID in paid source"
+    string domain "website, used as an ID"
+    string hubspot_id "ID in HubSpot"
+    string type "company, individual, health system, self operated"
+    string buying_level "operator or facility"
+  }
+  FACILITY {
+    string ccn PK "CMS Certification Number"
+    string npi
+    int beds
+    float occupancy
+    int rating
+  }
+  FACILITY_OPERATOR {
+    string ccn FK
+    string operator_uid FK
+    string role "operator, owner, manager"
+    date effective_from
+    date effective_to
+    string source
+    string cms_status "agrees, conflict, no chain"
+  }
+        </pre>
+        <ul class="notes">
+          <li><b>Facility</b> is keyed on the CMS Certification Number: public, stable and in every CMS dataset.</li>
+          <li><b>Operator</b> gets an internal id, cross-referenced to the paid source, the CMS chain, its domain and HubSpot.</li>
+          <li><b>The link</b> between them is dated. An ownership change closes one row and opens another, so history is never overwritten.</li>
+          <li><b>Independents</b> become self-operated accounts; <b>individual owners</b> carry the operating brand CMS links them to.</li>
+          <li><b>In HubSpot</b>: operator = parent company, facility = child company.</li>
+        </ul>
+      </div>
+      <div id="steps"></div>
+      <div class="stage" id="st-router">
+        <div>
+          <div class="num">+</div>
+          <h3>Inbound router</h3>
+          <p>A form fill is matched on email domain first, then facility name within the stated state, then operator name, and routed to the operator’s owner.</p>
+        </div>
+        <div class="two">
+          <form id="router-form" class="panel" autocomplete="off">
+            <label for="r-email">Work email</label><input id="r-email" type="text">
+            <label for="r-company">Company or facility</label><input id="r-company" type="text">
+            <label for="r-state">State</label><input id="r-state" type="text" maxlength="2">
+            <button type="submit">Route it</button>
+            <p class="hint">Try a preset:</p>
+            <div class="chips" id="r-presets"></div>
+          </form>
+          <div class="panel result" id="router-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p>Prototype built on a sample extract plus public CMS Care Compare data (Provider Information). Today’s tier is rebuilt from the brief’s description; score weights and ACV estimates are assumptions to calibrate against won and lost deals; Clay, HubSpot and Slack are stubbed. Source and docs: <a id="repo-link" href="https://github.com/avanrhyn/exacare_snf_model">GitHub repository</a>.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

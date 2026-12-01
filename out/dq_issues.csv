@@ -1,0 +1,162 @@
+entity,entity_key,field,issue,before,after,action
+facility,045414,ccn,leading zero stripped (CCN stored as number),45414,045414,auto-fixed
+facility,025010,ccn,leading zero stripped (CCN stored as number),25010,025010,auto-fixed
+facility,025037,ccn,leading zero stripped (CCN stored as number),25037,025037,auto-fixed
+facility,015215,ccn,leading zero stripped (CCN stored as number),15215,015215,auto-fixed
+facility,015009,ccn,leading zero stripped (CCN stored as number),15009,015009,auto-fixed
+facility,015374,ccn,leading zero stripped (CCN stored as number),15374,015374,auto-fixed
+facility,015044,ccn,leading zero stripped (CCN stored as number),15044,015044,auto-fixed
+facility,045177,ccn,leading zero stripped (CCN stored as number),45177,045177,auto-fixed
+facility,045219,ccn,leading zero stripped (CCN stored as number),45219,045219,auto-fixed
+facility,045221,ccn,leading zero stripped (CCN stored as number),45221,045221,auto-fixed
+facility,045449,ccn,leading zero stripped (CCN stored as number),45449,045449,auto-fixed
+facility,045303,ccn,leading zero stripped (CCN stored as number),45303,045303,auto-fixed
+facility,045166,ccn,leading zero stripped (CCN stored as number),45166,045166,auto-fixed
+facility,056348,ccn,leading zero stripped (CCN stored as number),56348,056348,auto-fixed
+facility,055076,ccn,leading zero stripped (CCN stored as number),55076,055076,auto-fixed
+facility,056186,ccn,leading zero stripped (CCN stored as number),56186,056186,auto-fixed
+facility,056438,ccn,leading zero stripped (CCN stored as number),56438,056438,auto-fixed
+facility,056079,ccn,leading zero stripped (CCN stored as number),56079,056079,auto-fixed
+facility,056188,ccn,leading zero stripped (CCN stored as number),56188,056188,auto-fixed
+facility,056313,ccn,leading zero stripped (CCN stored as number),56313,056313,auto-fixed
+facility,055952,ccn,leading zero stripped (CCN stored as number),55952,055952,auto-fixed
+facility,045143,ccn,leading zero stripped (CCN stored as number),45143,045143,auto-fixed
+facility,16E637,ccn,alphanumeric CCN (non-standard; verify CMS match),16E637,16E637,flagged
+facility,43A137,ccn,alphanumeric CCN (non-standard; verify CMS match),43A137,43A137,flagged
+facility,43A113,ccn,alphanumeric CCN (non-standard; verify CMS match),43A113,43A113,flagged
+facility,43A072,ccn,alphanumeric CCN (non-standard; verify CMS match),43A072,43A072,flagged
+facility,315335,zip,leading zero stripped,7470,07470,auto-fixed
+facility,315124,zip,leading zero stripped,8618,08618,auto-fixed
+facility,315225,zip,leading zero stripped,8109,08109,auto-fixed
+facility,315476,zip,leading zero stripped,7094,07094,auto-fixed
+facility,315344,zip,leading zero stripped,7087,07087,auto-fixed
+facility,225002,zip,leading zero stripped,1520,01520,auto-fixed
+facility,225334,zip,leading zero stripped,1583,01583,auto-fixed
+facility,315268,zip,leading zero stripped,7018,07018,auto-fixed
+facility,315187,zip,leading zero stripped,8043,08043,auto-fixed
+facility,315112,zip,leading zero stripped,7047,07047,auto-fixed
+facility,315465,zip,leading zero stripped,7087,07087,auto-fixed
+facility,315236,zip,leading zero stripped,7103,07103,auto-fixed
+facility,315413,zip,leading zero stripped,7305,07305,auto-fixed
+facility,315452,zip,leading zero stripped,7306,07306,auto-fixed
+facility,315229,zip,leading zero stripped,7420,07420,auto-fixed
+facility,315267,zip,leading zero stripped,8102,08102,auto-fixed
+facility,315183,zip,leading zero stripped,8002,08002,auto-fixed
+facility,315299,zip,leading zero stripped,7753,07753,auto-fixed
+facility,315190,zip,leading zero stripped,8701,08701,auto-fixed
+facility,495337,census,census exceeds licensed beds,139.0/132,,flagged
+facility,105670,census,census exceeds licensed beds,121.1/117,,flagged
+facility,435066,census,census exceeds licensed beds,117.0/114,,flagged
+facility,435070,census,census exceeds licensed beds,188.9/187,,flagged
+facility,125064,census,census exceeds licensed beds,148.1/119,,flagged
+facility,235582,census,census exceeds licensed beds,156.9/151,,flagged
+facility,235665,census,census exceeds licensed beds,153.8/120,,flagged
+facility,366462,census,census exceeds licensed beds,106.8/87,,flagged
+facility,366435,census,census exceeds licensed beds,115.3/100,,flagged
+facility,366393,census,census exceeds licensed beds,52.1/50,,flagged
+facility,366430,census,census exceeds licensed beds,56.9/50,,flagged
+facility,366445,census,census exceeds licensed beds,61.0/50,,flagged
+facility,366376,census,census exceeds licensed beds,53.4/50,,flagged
+facility,366361,census,census exceeds licensed beds,54.7/50,,flagged
+facility,366424,census,census exceeds licensed beds,56.8/50,,flagged
+facility,366354,census,census exceeds licensed beds,58.5/50,,flagged
+facility,366368,census,census exceeds licensed beds,58.2/50,,flagged
+facility,366439,census,census exceeds licensed beds,56.1/50,,flagged
+facility,195424,census,census exceeds licensed beds,109.4/100,,flagged
+facility,345337,census,census exceeds licensed beds,131.9/120,,flagged
+facility,345429,census,census exceeds licensed beds,100.7/90,,flagged
+facility,345395,census,census exceeds licensed beds,66.3/54,,flagged
+facility,145844,census,census exceeds licensed beds,106.2/96,,flagged
+facility,165610,census,census exceeds licensed beds,43.6/38,,flagged
+facility,43A137,census,census exceeds licensed beds,48.0/47,,flagged
+facility,366314,census,census exceeds licensed beds,22.0/20,,flagged
+facility,495434,census,census exceeds licensed beds,20.6/20,,flagged
+facility,555781,census,census exceeds licensed beds,169.7/99,,flagged
+facility,495225,census,census exceeds licensed beds,46.4/27,,flagged
+facility,395041,census,missing census,,,enrich from CMS
+facility,555780,census,missing census,,,enrich from CMS
+facility,395751,rating,no star rating (SFF),,,flagged
+facility,235719,rating,no star rating (SFF),,,flagged
+facility,495434,rating,no star rating (reason not given),,,flagged
+facility,265888,rating,no star rating (reason not given),,,flagged
+facility,"555781,555780",phone,shared phone across facilities (co-located / shared front desk),5629276586,,kept separate (distinct CCNs)
+facility,"366430,366424",phone,shared phone across facilities (co-located / shared front desk),6149816854,,kept separate (distinct CCNs)
+operator,OP-1071,website,"'website' is a registry URL, not a company domain",https://opencorporates.com/companies/us_la/40447409F,moved to registry_url,auto-fixed
+operator,OP-1118,website,"'website' is a linkedin URL, not a company domain",https://www.linkedin.com/company/premier-healthcare-management-llc/,moved to linkedin_url,auto-fixed
+operator,OP-1084,website,"'website' is a linkedin URL, not a company domain",https://www.linkedin.com/company/penn-health-partners/,moved to linkedin_url,auto-fixed
+operator,OP-1079,website,"'website' is a linkedin URL, not a company domain",https://www.linkedin.com/company/peach-health-group-llc/about/,moved to linkedin_url,auto-fixed
+facility,455855,operator,listed as independent but CMS links it to a chain (hidden parent),,CREATIVE SOLUTIONS IN HEALTHCARE,"re-parented, needs GTM Ops confirm"
+facility,366253,operator,listed as independent but CMS links it to a chain (hidden parent),,SABER HEALTHCARE GROUP,"re-parented, needs GTM Ops confirm"
+facility,365832,operator,listed as independent but CMS links it to a chain (hidden parent),,SABER HEALTHCARE GROUP,"re-parented, needs GTM Ops confirm"
+facility_operator,345081,operator,paid source operator disagrees with CMS chain,August Healthcare,SIMCHA HYMAN & NAFTALI ZANZIPER,ownership-change signal
+facility_operator,495428,operator,paid source operator disagrees with CMS chain,August Healthcare,SIMCHA HYMAN & NAFTALI ZANZIPER,ownership-change signal
+facility_operator,505183,operator,paid source operator disagrees with CMS chain,Avamere Health Services,AVALON HEALTH CARE,ownership-change signal
+facility_operator,365488,operator,paid source operator disagrees with CMS chain,Premier Healthcare Management LLC,DIVINE HEALTHCARE MANAGEMENT,ownership-change signal
+facility_operator,365259,operator,paid source operator disagrees with CMS chain,Premier Healthcare Management LLC,DIVINE HEALTHCARE MANAGEMENT,ownership-change signal
+facility_operator,315225,operator,paid source operator disagrees with CMS chain,Paramount Care Centers,EXCELSIOR CARE GROUP,ownership-change signal
+facility_operator,366339,operator,paid source operator disagrees with CMS chain,Otterbein Senior Life,OHIO LIVING COMMUNITIES,ownership-change signal
+facility_operator,675908,operator,paid source operator disagrees with CMS chain,Paramount Healthcare,HAMILTON COUNTY HOSPITAL DISTRICT,ownership-change signal
+facility_operator,676488,operator,paid source operator disagrees with CMS chain,Paramount Healthcare,HAMILTON COUNTY HOSPITAL DISTRICT,ownership-change signal
+facility_operator,676448,operator,paid source operator disagrees with CMS chain,Paramount Healthcare,HAMILTON COUNTY HOSPITAL DISTRICT,ownership-change signal
+facility_operator,255169,operator,paid source operator disagrees with CMS chain,Pathway Management,TREND CONSULTANTS,ownership-change signal
+facility_operator,145990,operator,paid source operator disagrees with CMS chain,Pearl Healthcare,SYMPHONY CARE NETWORK,ownership-change signal
+facility_operator,145312,operator,paid source operator disagrees with CMS chain,Pearl Healthcare,SYMPHONY CARE NETWORK,ownership-change signal
+operator,"OP-1061,OP-1063",name,similar operator names - not merged,Paramount Care Centers | Paramount Healthcare Consultants,,kept separate
+operator,"OP-1061,OP-1062",name,similar operator names - not merged,Paramount Care Centers | Paramount Healthcare,,kept separate
+operator,"OP-1063,OP-1062",name,similar operator names - not merged,Paramount Healthcare Consultants | Paramount Healthcare,,kept separate
+operator,"OP-1104,OP-1103",name,similar operator names - not merged,Pioneer Health Care | Pioneer Care,,kept separate
+facility,495337,beds,bed count differs from CMS by 10+,132,157,CMS value used
+facility,105670,beds,bed count differs from CMS by 10+,117,131,CMS value used
+facility,435066,beds,bed count differs from CMS by 10+,114,126,CMS value used
+facility,435029,beds,bed count differs from CMS by 10+,42,30,CMS value used
+facility,335092,beds,bed count differs from CMS by 10+,1389,164,CMS value used
+facility,125064,beds,bed count differs from CMS by 10+,119,163,CMS value used
+facility,365581,beds,bed count differs from CMS by 10+,108,72,CMS value used
+facility,365506,beds,bed count differs from CMS by 10+,116,44,CMS value used
+facility,366339,beds,bed count differs from CMS by 10+,57,39,CMS value used
+facility,365470,beds,bed count differs from CMS by 10+,85,36,CMS value used
+facility,365358,beds,bed count differs from CMS by 10+,102,32,CMS value used
+facility,365051,beds,bed count differs from CMS by 10+,81,36,CMS value used
+facility,365416,beds,bed count differs from CMS by 10+,128,35,CMS value used
+facility,235582,beds,bed count differs from CMS by 10+,151,172,CMS value used
+facility,235433,beds,bed count differs from CMS by 10+,126,105,CMS value used
+facility,235665,beds,bed count differs from CMS by 10+,120,163,CMS value used
+facility,366462,beds,bed count differs from CMS by 10+,87,124,CMS value used
+facility,366435,beds,bed count differs from CMS by 10+,100,128,CMS value used
+facility,366393,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366430,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,365346,beds,bed count differs from CMS by 10+,190,154,CMS value used
+facility,366445,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366376,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366361,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366424,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366354,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366368,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,366439,beds,bed count differs from CMS by 10+,50,60,CMS value used
+facility,525305,beds,bed count differs from CMS by 10+,85,49,CMS value used
+facility,195490,beds,bed count differs from CMS by 10+,192,172,CMS value used
+facility,195329,beds,bed count differs from CMS by 10+,120,108,CMS value used
+facility,195424,beds,bed count differs from CMS by 10+,100,130,CMS value used
+facility,195221,beds,bed count differs from CMS by 10+,146,124,CMS value used
+facility,195318,beds,bed count differs from CMS by 10+,176,150,CMS value used
+facility,195532,beds,bed count differs from CMS by 10+,145,124,CMS value used
+facility,255169,beds,bed count differs from CMS by 10+,100,80,CMS value used
+facility,255097,beds,bed count differs from CMS by 10+,120,105,CMS value used
+facility,255104,beds,bed count differs from CMS by 10+,110,90,CMS value used
+facility,255278,beds,bed count differs from CMS by 10+,120,100,CMS value used
+facility,345337,beds,bed count differs from CMS by 10+,120,142,CMS value used
+facility,345013,beds,bed count differs from CMS by 10+,129,142,CMS value used
+facility,345429,beds,bed count differs from CMS by 10+,90,108,CMS value used
+facility,345395,beds,bed count differs from CMS by 10+,54,70,CMS value used
+facility,395080,beds,bed count differs from CMS by 10+,395,343,CMS value used
+facility,195497,beds,bed count differs from CMS by 10+,151,135,CMS value used
+facility,365882,beds,bed count differs from CMS by 10+,114,99,CMS value used
+facility,425393,beds,bed count differs from CMS by 10+,18,5,CMS value used
+facility,425406,beds,bed count differs from CMS by 10+,44,25,CMS value used
+facility,425389,beds,bed count differs from CMS by 10+,87,48,CMS value used
+facility,425396,beds,bed count differs from CMS by 10+,44,22,CMS value used
+facility,365362,beds,bed count differs from CMS by 10+,99,74,CMS value used
+facility,43A113,beds,bed count differs from CMS by 10+,53,40,CMS value used
+facility,245102,beds,bed count differs from CMS by 10+,71,61,CMS value used
+facility,215010,beds,bed count differs from CMS by 10+,170,195,CMS value used
+facility,555781,beds,bed count differs from CMS by 10+,99,12,CMS value used

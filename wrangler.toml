@@ -1,0 +1,5 @@
+# Cloudflare Pages: static site, no build step. Deploy with:
+#   npx wrangler pages deploy web --project-name exacare-snf-graph
+name = "exacare-snf-graph"
+pages_build_output_dir = "web"
+compatibility_date = "2026-11-01"

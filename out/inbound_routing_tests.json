@@ -1,0 +1,95 @@
+[
+  {
+    "form": {
+      "email": "demo.lead@pearlhcm.com",
+      "company": "Pearl Senior Care",
+      "state": "IL"
+    },
+    "match": "email_domain",
+    "operator_uid": "OPR-1083",
+    "operator": "Pearl Healthcare",
+    "tier": "A",
+    "facility": null,
+    "recent_ownership_change": true,
+    "route_to": "Owner of Pearl Healthcare (Tier A)",
+    "trace": [
+      "email domain 'pearlhcm.com' -> 1 operator match"
+    ]
+  },
+  {
+    "form": {
+      "email": "demo.lead1@gmail.com",
+      "company": "Heritage Manor",
+      "state": "LA"
+    },
+    "match": "facility_name+state",
+    "operator_uid": "OPR-1071",
+    "operator": "Pathway Management",
+    "tier": "A",
+    "facility": null,
+    "recent_ownership_change": false,
+    "route_to": "Owner of Pathway Management (Tier A)",
+    "trace": [
+      "free-mail domain 'gmail.com' ignored",
+      "facility-name match 'Heritage Manor' in LA -> 9 candidates",
+      "all candidates roll up to one operator"
+    ]
+  },
+  {
+    "form": {
+      "email": "demo.lead2@yahoo.com",
+      "company": "Heritage Manor Nursing",
+      "state": "MI"
+    },
+    "match": "facility_name+state",
+    "operator_uid": "OPR-1104",
+    "operator": "Pioneer Health Care",
+    "tier": "B",
+    "facility": "Heritage Manor Nursing and Rehabilitation Center (235234)",
+    "recent_ownership_change": false,
+    "route_to": "Owner of Pioneer Health Care (Tier B)",
+    "trace": [
+      "free-mail domain 'yahoo.com' ignored",
+      "facility-name match 'Heritage Manor Nursing' in MI -> 1 candidates",
+      "unique facility"
+    ]
+  },
+  {
+    "form": {
+      "email": "demo.lead3@outlook.com",
+      "company": "Avante Rehabilitation Center",
+      "state": "TX"
+    },
+    "match": "facility_name+state",
+    "operator_uid": "OPR-1062",
+    "operator": "Paramount Healthcare",
+    "tier": "A",
+    "facility": "AVANTE REHABILITATION CENTER (675908)",
+    "recent_ownership_change": false,
+    "route_to": "Owner of Paramount Healthcare (Tier A)",
+    "trace": [
+      "free-mail domain 'outlook.com' ignored",
+      "facility-name match 'Avante Rehabilitation Center' in TX -> 1 candidates",
+      "unique facility"
+    ]
+  },
+  {
+    "form": {
+      "email": "intake@example.org",
+      "company": "The Sapphire at Northwoods",
+      "state": "IL"
+    },
+    "match": "facility_name+state",
+    "operator_uid": "OPR-1083",
+    "operator": "Pearl Healthcare",
+    "tier": "A",
+    "facility": "The Sapphire at Northwoods (145312)",
+    "recent_ownership_change": true,
+    "route_to": "Owner of Pearl Healthcare (Tier A)",
+    "trace": [
+      "email domain 'example.org' -> 0 operator match",
+      "facility-name match 'The Sapphire at Northwoods' in IL -> 2 candidates",
+      "all candidates roll up to one operator"
+    ]
+  }
+]

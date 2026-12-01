@@ -1,0 +1,171 @@
+operator_uid,task,query,provider,priority
+OPR-1200,find_company_domain,Rollins-Nelson Healthcare Management,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1200,find_linkedin_company,Rollins-Nelson Healthcare Management,Clay: LinkedIn company lookup,normal
+OPR-1200,find_contacts,"Rollins-Nelson Healthcare Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1200,monitor_jobs,"Rollins-Nelson Healthcare Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1727,find_company_domain,Key Health Management,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1727,find_linkedin_company,Key Health Management,Clay: LinkedIn company lookup,normal
+OPR-1727,find_contacts,"Key Health Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1727,monitor_jobs,"Key Health Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-182,find_company_domain,Bradford Montgomery,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-182,find_linkedin_company,Bradford Montgomery,Clay: LinkedIn company lookup,normal
+OPR-182,find_contacts,"Bradford Montgomery: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-182,monitor_jobs,"Bradford Montgomery: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-182,pull_unmapped_facilities,CMS chain_id=87: 4 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1319,find_company_domain,"Oklahoma Nursing Homes, Ltd.",Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1319,find_linkedin_company,"Oklahoma Nursing Homes, Ltd.",Clay: LinkedIn company lookup,normal
+OPR-1319,find_contacts,"Oklahoma Nursing Homes, Ltd.: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1319,monitor_jobs,"Oklahoma Nursing Homes, Ltd.: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-130,find_company_domain,Crestpark,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-130,find_linkedin_company,Crestpark,Clay: LinkedIn company lookup,normal
+OPR-130,find_contacts,"Crestpark: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-130,monitor_jobs,"Crestpark: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-909,find_company_domain,Meridian Management,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-909,find_linkedin_company,Meridian Management,Clay: LinkedIn company lookup,normal
+OPR-909,find_contacts,"Meridian Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-909,monitor_jobs,"Meridian Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-909,pull_unmapped_facilities,CMS chain_id=851: 44 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1496,find_company_domain,Westminster-Canterbury Communities,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1496,find_linkedin_company,Westminster-Canterbury Communities,Clay: LinkedIn company lookup,normal
+OPR-1496,find_contacts,"Westminster-Canterbury Communities: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1496,monitor_jobs,"Westminster-Canterbury Communities: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1012,find_company_domain,Oak Management Services,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1012,find_linkedin_company,Oak Management Services,Clay: LinkedIn company lookup,normal
+OPR-1012,find_contacts,"Oak Management Services: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1012,monitor_jobs,"Oak Management Services: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1350,find_company_domain,Tenenbaum Family,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1350,find_linkedin_company,Tenenbaum Family,Clay: LinkedIn company lookup,normal
+OPR-1350,find_contacts,"Tenenbaum Family: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1350,monitor_jobs,"Tenenbaum Family: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1408,find_company_domain,Tricale Management,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1408,find_linkedin_company,Tricale Management,Clay: LinkedIn company lookup,normal
+OPR-1408,find_contacts,"Tricale Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1408,monitor_jobs,"Tricale Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1071,find_company_domain,Pathway Management,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1071,find_linkedin_company,Pathway Management,Clay: LinkedIn company lookup,normal
+OPR-1071,find_contacts,"Pathway Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1071,monitor_jobs,"Pathway Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1029,find_linkedin_company,Optalis Health,Clay: LinkedIn company lookup,normal
+OPR-1029,find_contacts,"Optalis Health: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1029,monitor_jobs,"Optalis Health: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1029,pull_unmapped_facilities,CMS chain_id=601: 1 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1118,find_company_domain,Premier Healthcare Management LLC,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1118,find_contacts,"Premier Healthcare Management LLC: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1118,monitor_jobs,"Premier Healthcare Management LLC: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1039,find_linkedin_company,Otterbein Senior Life,Clay: LinkedIn company lookup,normal
+OPR-1039,find_contacts,"Otterbein Senior Life: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1039,monitor_jobs,"Otterbein Senior Life: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-112,find_linkedin_company,Avera Health,Clay: LinkedIn company lookup,normal
+OPR-112,find_contacts,"Avera Health: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-112,monitor_jobs,"Avera Health: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1083,find_linkedin_company,Pearl Healthcare,Clay: LinkedIn company lookup,normal
+OPR-1083,find_contacts,"Pearl Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1083,monitor_jobs,"Pearl Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1061,find_linkedin_company,Paramount Care Centers,Clay: LinkedIn company lookup,normal
+OPR-1061,find_contacts,"Paramount Care Centers: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1061,monitor_jobs,"Paramount Care Centers: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1063,find_linkedin_company,Paramount Healthcare Consultants,Clay: LinkedIn company lookup,normal
+OPR-1063,find_contacts,"Paramount Healthcare Consultants: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1063,monitor_jobs,"Paramount Healthcare Consultants: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1063,pull_unmapped_facilities,CMS chain_id=396: 1 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1062,find_linkedin_company,Paramount Healthcare,Clay: LinkedIn company lookup,normal
+OPR-1062,find_contacts,"Paramount Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1062,monitor_jobs,"Paramount Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-109,find_linkedin_company,Avante Group,Clay: LinkedIn company lookup,normal
+OPR-109,find_contacts,"Avante Group: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-109,monitor_jobs,"Avante Group: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1020,find_linkedin_company,Ohio Living,Clay: LinkedIn company lookup,normal
+OPR-1020,find_contacts,"Ohio Living: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1020,monitor_jobs,"Ohio Living: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1020,pull_unmapped_facilities,CMS chain_id=383: 1 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1046,find_linkedin_company,Pacific Retirement Communities,Clay: LinkedIn company lookup,normal
+OPR-1046,find_contacts,"Pacific Retirement Communities: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1046,monitor_jobs,"Pacific Retirement Communities: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1105,find_linkedin_company,Pivotal Healthcare,Clay: LinkedIn company lookup,normal
+OPR-1105,find_contacts,"Pivotal Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1105,monitor_jobs,"Pivotal Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-102,find_linkedin_company,August Healthcare,Clay: LinkedIn company lookup,normal
+OPR-102,find_contacts,"August Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-102,monitor_jobs,"August Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1081,find_linkedin_company,Peak Resources,Clay: LinkedIn company lookup,normal
+OPR-1081,find_contacts,"Peak Resources: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1081,monitor_jobs,"Peak Resources: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1104,find_linkedin_company,Pioneer Health Care,Clay: LinkedIn company lookup,normal
+OPR-1104,find_contacts,"Pioneer Health Care: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1104,monitor_jobs,"Pioneer Health Care: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1019,find_linkedin_company,Ohana Pacific Management,Clay: LinkedIn company lookup,normal
+OPR-1019,find_contacts,"Ohana Pacific Management: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1019,monitor_jobs,"Ohana Pacific Management: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1030,find_linkedin_company,Optima Care,Clay: LinkedIn company lookup,normal
+OPR-1030,find_contacts,"Optima Care: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1030,monitor_jobs,"Optima Care: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1030,pull_unmapped_facilities,CMS chain_id=386: 2 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1094,find_linkedin_company,Phoenix Healthcare,Clay: LinkedIn company lookup,normal
+OPR-1094,find_contacts,"Phoenix Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1094,monitor_jobs,"Phoenix Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1010,find_linkedin_company,NYC Health+Hospitals,Clay: LinkedIn company lookup,normal
+OPR-1010,find_contacts,"NYC Health+Hospitals: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1010,monitor_jobs,"NYC Health+Hospitals: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1084,find_company_domain,Penn Health Partners,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1084,find_contacts,"Penn Health Partners: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1084,monitor_jobs,"Penn Health Partners: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1084,pull_unmapped_facilities,CMS chain_id=408: 1 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1092,find_linkedin_company,Philosophy Care Centers,Clay: LinkedIn company lookup,normal
+OPR-1092,find_contacts,"Philosophy Care Centers: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1092,monitor_jobs,"Philosophy Care Centers: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1120,find_linkedin_company,Presbyterian Communitites of SC,Clay: LinkedIn company lookup,normal
+OPR-1120,find_contacts,"Presbyterian Communitites of SC: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1120,monitor_jobs,"Presbyterian Communitites of SC: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1079,find_company_domain,Peach Health Group,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-1079,find_contacts,"Peach Health Group: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1079,monitor_jobs,"Peach Health Group: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1093,find_linkedin_company,Phoebe,Clay: LinkedIn company lookup,normal
+OPR-1093,find_contacts,"Phoebe: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1093,monitor_jobs,"Phoebe: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-108,find_linkedin_company,Avamere Health Services,Clay: LinkedIn company lookup,normal
+OPR-108,find_contacts,"Avamere Health Services: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-108,monitor_jobs,"Avamere Health Services: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-108,pull_unmapped_facilities,CMS chain_id=58: 24 facilities not in our DB,CMS Provider Info API (free),high
+OPR-1011,find_linkedin_company,Nye Health Services,Clay: LinkedIn company lookup,normal
+OPR-1011,find_contacts,"Nye Health Services: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1011,monitor_jobs,"Nye Health Services: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1013,find_linkedin_company,Oak Park Place,Clay: LinkedIn company lookup,normal
+OPR-1013,find_contacts,"Oak Park Place: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1013,monitor_jobs,"Oak Park Place: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1035,find_linkedin_company,OsbyCorp,Clay: LinkedIn company lookup,normal
+OPR-1035,find_contacts,"OsbyCorp: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1035,monitor_jobs,"OsbyCorp: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1070,find_linkedin_company,Partners Senior Living Options,Clay: LinkedIn company lookup,normal
+OPR-1070,find_contacts,"Partners Senior Living Options: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-1070,monitor_jobs,"Partners Senior Living Options: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-1033,find_linkedin_company,Oriol Healthcare,Clay: LinkedIn company lookup,normal
+OPR-1076,find_linkedin_company,Peace Care,Clay: LinkedIn company lookup,normal
+OPR-1102,find_linkedin_company,Pinnacle Living,Clay: LinkedIn company lookup,normal
+OPR-104,find_linkedin_company,Aurora Health Management,Clay: LinkedIn company lookup,normal
+OPR-1038,find_linkedin_company,Oswego Health,Clay: LinkedIn company lookup,normal
+OPR-1044,find_linkedin_company,Ozark Health,Clay: LinkedIn company lookup,normal
+OPR-1045,find_linkedin_company,Pacific Healthcare Ventures,Clay: LinkedIn company lookup,normal
+OPR-1078,find_linkedin_company,PeaceHealth,Clay: LinkedIn company lookup,normal
+OPR-1103,find_linkedin_company,Pioneer Care,Clay: LinkedIn company lookup,normal
+OPR-SELF-265846,find_linkedin_company,Abundant Acres Care And Rehab,Clay: LinkedIn company lookup,normal
+OPR-CMS169,find_company_domain,Creative Solutions In Healthcare,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-CMS169,find_linkedin_company,Creative Solutions In Healthcare,Clay: LinkedIn company lookup,normal
+OPR-CMS169,find_contacts,"Creative Solutions In Healthcare: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-CMS169,monitor_jobs,"Creative Solutions In Healthcare: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-CMS169,pull_unmapped_facilities,CMS chain_id=169: 149 facilities not in our DB,CMS Provider Info API (free),high
+OPR-SELF-555281,find_linkedin_company,Oroville Hospital Post-Acute Center,Clay: LinkedIn company lookup,normal
+OPR-SELF-345093,find_linkedin_company,Maryfield Nursing Home,Clay: LinkedIn company lookup,normal
+OPR-SELF-515124,find_linkedin_company,Pendleton Manor,Clay: LinkedIn company lookup,normal
+OPR-SELF-146099,find_linkedin_company,Friendship Manor,Clay: LinkedIn company lookup,normal
+OPR-SELF-245102,find_linkedin_company,Sauer Health Care,Clay: LinkedIn company lookup,normal
+OPR-SELF-525553,find_linkedin_company,Shell Lake Health Care Center,Clay: LinkedIn company lookup,normal
+OPR-CMS461,find_company_domain,Saber Healthcare Group,Clay: Google/Clearbit waterfall -> validate by facility-site backlinks,high
+OPR-CMS461,find_linkedin_company,Saber Healthcare Group,Clay: LinkedIn company lookup,normal
+OPR-CMS461,find_contacts,"Saber Healthcare Group: COO/VP Ops, Admissions/Intake Director, Regional VP, VP BD, CTO/VP Strategy",Clay: people search -> email waterfall -> verify,high
+OPR-CMS461,monitor_jobs,"Saber Healthcare Group: admissions, intake, referral, regional director postings",Clay job-change / postings monitor (weekly),normal
+OPR-CMS461,pull_unmapped_facilities,CMS chain_id=461: 124 facilities not in our DB,CMS Provider Info API (free),high
+OPR-SELF-025037,find_linkedin_company,Yukon Kuskokwim Elder'S Home,Clay: LinkedIn company lookup,normal
+OPR-SELF-015215,find_linkedin_company,Bibb Med Center Nursing Home,Clay: LinkedIn company lookup,normal
+OPR-SELF-015009,find_linkedin_company,"Burns Nursing Home, Inc.",Clay: LinkedIn company lookup,normal
+OPR-SELF-015374,find_linkedin_company,Camden Nursing Facility Inc.,Clay: LinkedIn company lookup,normal
+OPR-SELF-015044,find_linkedin_company,"Caregivers Of Pleasant Grove, Inc",Clay: LinkedIn company lookup,normal

@@ -1,0 +1,64 @@
+operator_uid,operator_name_src,operator_type,operating_brand,origin,website_domain,linkedin_url,cms_chain_id,cms_chain_name,facilities,footprint_facilities,unmapped_facilities,beds,occupancy,states,avg_rating,tier,fit_score,legacy_tier,est_acv_potential,recent_changes,intent_score,priority_score,active_signals
+OPR-1029,Optalis Health,company,,paid_source,optalishealthcare.com,,601,OPTALIS HEALTH & REHABILITATION,35,36.0,1.0,4508,0.786,"MI, OH",2.4857142857142858,A,79.3,A,270000,0,12.0,91.3,SIG-009
+OPR-1071,Pathway Management,company,,paid_source,,,779,THE BEEBE FAMILY,51,51.0,0.0,5528,0.834,"LA, MS",2.823529411764706,A,69.4,A,332000,0,15.0,84.4,SIG-008
+OPR-1083,Pearl Healthcare,company,,paid_source,pearlhcm.com,,595,PEARL HEALTHCARE,17,17.0,0.0,2437,0.77,IL,2.4705882352941178,A,69.1,A,146000,2,25.0,94.1,SIG-003
+OPR-1063,Paramount Healthcare Consultants,company,,paid_source,paramounthcla.com,,396,PARAMOUNT HEALTHCARE CONSULTANTS,13,14.0,1.0,1508,0.589,LA,2.5384615384615383,A,69.0,A,90000,0,20.0,89.0,"SIG-012, SIG-022"
+OPR-1062,Paramount Healthcare,company,,paid_source,paramounthc.com,,775,PARAMOUNT HEALTHCARE,12,12.0,0.0,1438,0.61,TX,2.75,A,68.6,A,86000,0,8.0,76.6,SIG-023
+OPR-1118,Premier Healthcare Management LLC,company,,paid_source,,https://www.linkedin.com/company/premier-healthcare-management-llc/,765,JONATHAN BLEIER,25,25.0,0.0,4254,0.927,"FL, NJ, NY, OH, PA",2.44,A,66.8,A,255000,2,30.0,96.8,"SIG-004, SIG-015"
+OPR-1061,Paramount Care Centers,company,,paid_source,paramountcarecenters.com,,774,PARAMOUNT CARE CENTERS,14,14.0,0.0,2457,0.91,"NJ, PA",3.357142857142857,A,64.0,A,147000,0,0.0,64.0,
+OPR-109,Avante Group,company,,paid_source,avantecenters.com,,59,AVANTE CENTERS,11,11.0,0.0,1408,0.839,FL,2.3636363636363638,A,61.4,A,84000,0,12.0,73.4,SIG-013
+OPR-1094,Phoenix Healthcare,company,,paid_source,phoenixhealthcarellc.com,,401,PHOENIX HEALTHCARE,6,6.0,0.0,603,0.636,OK,2.6666666666666665,A,60.4,B,36000,0,20.0,80.4,"SIG-014, SIG-026"
+OPR-1039,Otterbein Senior Life,company,,paid_source,otterbein.org,,389,OTTERBEIN SENIORLIFE,21,21.0,0.0,1383,0.873,"IN, OH",3.4285714285714284,B,59.9,A,83000,1,30.0,89.9,"SIG-001, SIG-011"
+OPR-1046,Pacific Retirement Communities,company,,paid_source,retirement.org,,391,PACIFIC RETIREMENT SERVICES,10,10.0,0.0,542,0.632,"CA, OR, TX, WA, WI",4.7,B,59.4,A,33000,1,23.0,82.4,"SIG-002, SIG-024"
+OPR-1010,NYC Health+Hospitals,health_system,,paid_source,nychealthandhospitals.org,,368,NEW YORK CITY HEALTH + HOSPITALS,5,5.0,0.0,1898,0.816,NY,4.8,B,58.0,B,114000,0,0.0,58.0,
+OPR-182,Bradford Montgomery,individual,,paid_source,,,87,BRADFORD MONTGOMERY,7,11.0,4.0,570,0.574,"AR, OK",2.142857142857143,B,57.9,B,34000,0,8.0,65.9,SIG-017
+OPR-1727,Moishe Mayer,individual,Key Health Management,paid_source,,,767,KEY HEALTH MANAGEMENT,8,8.0,0.0,883,0.747,"MD, OH",2.0,B,55.4,B,53000,5,15.0,70.4,SIG-005
+OPR-1408,Tricale Management,company,,paid_source,,,720,CONHOLD,5,5.0,0.0,595,0.393,OK,4.0,B,55.3,B,36000,0,8.0,63.3,SIG-021
+OPR-1030,Optima Care,company,,paid_source,myoptimacare.com,,386,OPTIMA CARE,6,8.0,2.0,1298,0.849,"NJ, NY",3.1666666666666665,B,55.2,B,78000,0,8.0,63.2,SIG-010
+OPR-102,August Healthcare,company,,paid_source,augusthcg.com,,833,AUGUST HEALTHCARE,9,9.0,0.0,943,0.819,"NC, VA",3.0,B,53.3,B,57000,0,15.0,68.3,SIG-006
+OPR-1081,Peak Resources,company,,paid_source,peakresourcesinc.com,,397,"PEAK RESOURCES, INC.",9,9.0,0.0,982,0.873,NC,3.2222222222222223,B,51.7,B,59000,0,0.0,51.7,
+OPR-112,Avera Health,health_system,,paid_source,avera.org,,61,AVERA HEALTH,18,18.0,0.0,1186,0.909,"IA, MN, NE, SD",4.111111111111111,B,50.2,A,71000,0,0.0,50.2,
+OPR-1319,Steven Tubbs,individual,"Oklahoma Nursing Homes, Ltd.",paid_source,,,384,"OKLAHOMA NURSING HOMES, LTD.",7,7.0,0.0,575,0.52,OK,2.0,B,50.0,B,34000,0,8.0,58.0,SIG-018
+OPR-1019,Ohana Pacific Management,company,,paid_source,ohanapacific.com,,382,OHANA PACIFIC MANAGEMENT CO.,6,6.0,0.0,654,0.71,HI,3.5,B,48.9,B,39000,0,8.0,56.9,SIG-025
+OPR-1350,Tenenbaum Family,family,,paid_source,,,,,5,5.0,0.0,1840,0.932,NY,3.0,B,48.9,B,110000,0,0.0,48.9,
+OPR-1079,Peach Health Group,company,,paid_source,,https://www.linkedin.com/company/peach-health-group-llc/about/,,,4,4.0,0.0,657,0.802,GA,1.75,B,48.6,C,39000,0,0.0,48.6,
+OPR-1104,Pioneer Health Care,company,,paid_source,pioneerhcm.com,,403,PIONEER HEALTHCARE MANAGEMENT,9,9.0,0.0,508,0.792,MI,2.25,B,48.5,B,30000,0,0.0,48.5,
+OPR-1084,Penn Health Partners,company,,paid_source,,https://www.linkedin.com/company/penn-health-partners/,408,POLLAK HOLDINGS,5,6.0,1.0,628,0.663,PA,1.25,B,48.3,B,38000,0,5.0,53.3,SIG-027
+OPR-1093,Phoebe,company,,paid_source,phoebe.org,,,,4,4.0,0.0,663,0.739,PA,3.75,B,48.0,C,40000,0,0.0,48.0,
+OPR-1020,Ohio Living,company,,paid_source,ohioliving.org,,383,OHIO LIVING COMMUNITIES,10,11.0,1.0,425,0.899,OH,3.9,B,47.9,A,26000,0,0.0,47.9,
+OPR-108,Avamere Health Services,company,,paid_source,avamere.com,,58,AVAMERE,3,27.0,24.0,269,0.64,"OR, WA",3.0,B,47.8,C,16000,0,20.0,67.8,"SIG-007, SIG-028"
+OPR-1092,Philosophy Care Centers,company,,paid_source,philosophycare.com,,400,PHILOSOPHY CARE CENTERS,5,5.0,0.0,1196,0.939,"NJ, NY",3.0,B,46.8,B,72000,0,0.0,46.8,
+OPR-130,Barbara Belew / Melisha Dilks,individual,Crestpark,paid_source,,,722,CRESTPARK,6,6.0,0.0,550,0.439,AR,3.6666666666666665,C,44.5,B,33000,0,8.0,52.5,SIG-019
+OPR-1070,Partners Senior Living Options,company,,paid_source,pslomn.com,,,,3,3.0,0.0,178,0.79,MN,3.0,C,43.7,C,11000,0,0.0,43.7,
+OPR-1012,Oak Management Services,company,,paid_source,,,,,5,5.0,0.0,670,0.73,TX,4.2,C,43.4,B,40000,0,5.0,48.4,SIG-020
+OPR-1105,Pivotal Healthcare,company,,paid_source,pivotalhc.com,,404,PIVOTAL HEALTH CARE,10,10.0,0.0,435,0.905,"IA, KS, MO",4.222222222222222,C,42.9,A,26000,0,0.0,42.9,
+OPR-1013,Oak Park Place,company,,paid_source,oakparkplace.com,,,,3,3.0,0.0,168,0.676,WI,2.0,C,42.4,C,10000,0,5.0,47.4,SIG-029
+OPR-1200,Rollins-Nelson Healthcare Management,company,,paid_source,,,456,ROLLINS-NELSON HEALTHCARE MANAGEMENT,9,9.0,0.0,1140,0.937,CA,2.2222222222222223,C,41.4,B,68000,0,0.0,41.4,
+OPR-909,Meridian Management,company,,paid_source,,,851,DAVID JOHNSON,6,50.0,44.0,646,0.924,"CA, NV",2.6666666666666665,C,41.1,B,39000,0,0.0,41.1,
+OPR-1035,OsbyCorp,company,,paid_source,osbycorp.com,,388,OSBYCORP,3,3.0,0.0,213,0.618,"IA, MO",2.3333333333333335,C,40.6,C,13000,0,5.0,45.6,SIG-030
+OPR-1496,Westminster-Canterbury Communities,company,,paid_source,,,,,6,6.0,0.0,466,0.93,VA,4.833333333333333,C,38.0,B,28000,0,8.0,46.0,SIG-016
+OPR-1011,Nye Health Services,company,,paid_source,nyehealthservices.com,,,,3,3.0,0.0,223,0.886,NE,4.333333333333333,C,37.3,C,13000,0,0.0,37.3,
+OPR-CMS169,Creative Solutions In Healthcare,company,,cms_chain,,,169,CREATIVE SOLUTIONS IN HEALTHCARE,1,150.0,149.0,145,0.407,TX,1.0,C,37.0,D,9000,0,0.0,37.0,
+OPR-1120,Presbyterian Communitites of SC,company,,paid_source,prescommunities.org,,411,PRESBYTERIAN COMMUNITIES OF SOUTH CAROLINA,5,5.0,0.0,122,0.853,SC,4.4,C,32.9,B,7000,0,0.0,32.9,
+OPR-1033,Oriol Healthcare,company,,paid_source,oriolhealthcare.com,,,,2,2.0,0.0,215,0.889,MA,4.0,C,31.9,C,13000,0,0.0,31.9,
+OPR-CMS461,Saber Healthcare Group,company,,cms_chain,,,461,SABER HEALTHCARE GROUP,2,126.0,124.0,197,0.909,OH,3.5,C,30.3,C,12000,0,0.0,30.3,
+OPR-1076,Peace Care,company,,paid_source,peacecarenj.org,,,,2,2.0,0.0,259,0.892,NJ,3.5,D,28.5,C,16000,0,0.0,28.5,
+OPR-SELF-265846,Abundant Acres Care And Rehab,self_operated,,self_operated,,,,,1,1.0,0.0,88,0.615,MO,1.0,D,20.3,D,5000,0,0.0,20.3,
+OPR-104,Aurora Health Management,company,,paid_source,aurorahealthmgt.com,,,,1,1.0,0.0,170,0.915,MD,5.0,D,18.7,D,10000,0,0.0,18.7,
+OPR-1044,Ozark Health,health_system,,paid_source,ozarkhealth.net,,,,1,1.0,0.0,118,0.779,AR,1.0,D,18.3,D,7000,0,0.0,18.3,
+OPR-1102,Pinnacle Living,company,,paid_source,pinnacleliving.org,,,,2,2.0,0.0,42,0.931,VA,5.0,D,17.0,C,3000,0,0.0,17.0,
+OPR-1103,Pioneer Care,company,,paid_source,pioneercare.org,,,,1,1.0,0.0,105,0.866,MN,5.0,D,16.0,D,6000,0,0.0,16.0,
+OPR-SELF-015374,Camden Nursing Facility Inc.,self_operated,,self_operated,,,,,1,1.0,0.0,95,0.578,AL,5.0,D,16.0,D,6000,0,0.0,16.0,
+OPR-1078,PeaceHealth,health_system,,paid_source,peacehealth.org,,,,1,1.0,0.0,29,0.769,AK,3.0,D,15.6,D,2000,0,0.0,15.6,
+OPR-1038,Oswego Health,health_system,,paid_source,oswegohealth.org,,,,1,1.0,0.0,120,0.93,NY,5.0,D,13.2,D,7000,0,0.0,13.2,
+OPR-SELF-015215,Bibb Med Center Nursing Home,self_operated,,self_operated,,,,,1,1.0,0.0,131,0.809,AL,1.0,D,13.2,D,8000,0,0.0,13.2,
+OPR-SELF-245102,Sauer Health Care,self_operated,,self_operated,,,,,1,1.0,0.0,61,0.766,MN,3.0,D,12.6,D,4000,0,0.0,12.6,
+OPR-SELF-015044,"Caregivers Of Pleasant Grove, Inc",self_operated,,self_operated,,,,,1,1.0,0.0,64,0.814,AL,1.0,D,11.2,D,4000,0,0.0,11.2,
+OPR-SELF-555281,Oroville Hospital Post-Acute Center,self_operated,,self_operated,,,,,1,1.0,0.0,126,0.871,CA,1.0,D,10.5,D,8000,0,0.0,10.5,
+OPR-SELF-515124,Pendleton Manor,self_operated,,self_operated,,,,,1,1.0,0.0,89,0.948,WV,3.0,D,10.4,D,5000,0,0.0,10.4,
+OPR-SELF-146099,Friendship Manor,self_operated,,self_operated,,,,,1,1.0,0.0,94,0.809,IL,4.0,D,10.0,D,6000,0,0.0,10.0,
+OPR-1045,Pacific Healthcare Ventures,company,,paid_source,pacifichv.com,,,,1,1.0,0.0,42,0.886,HI,1.0,D,8.3,D,3000,0,0.0,8.3,
+OPR-SELF-345093,Maryfield Nursing Home,self_operated,,self_operated,,,,,1,1.0,0.0,115,0.914,NC,5.0,D,8.1,D,7000,0,0.0,8.1,
+OPR-SELF-525553,Shell Lake Health Care Center,self_operated,,self_operated,,,,,1,1.0,0.0,50,0.776,WI,4.0,D,5.3,D,3000,0,0.0,5.3,
+OPR-SELF-015009,"Burns Nursing Home, Inc.",self_operated,,self_operated,,,,,1,1.0,0.0,57,0.877,AL,2.0,D,2.8,D,3000,0,0.0,2.8,
+OPR-SELF-025037,Yukon Kuskokwim Elder'S Home,self_operated,,self_operated,,,,,1,1.0,0.0,18,0.967,AK,4.0,D,0.0,D,1000,0,0.0,0.0,
